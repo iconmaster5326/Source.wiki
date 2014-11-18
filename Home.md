@@ -19,3 +19,9 @@ Source is a compiled programming language designed to cross-compile. It compiles
 [SourceBench]( https://drone.io/github.com/iconmaster5326/SourceBench/files)
 
 [SourceBox]( https://drone.io/github.com/iconmaster5326/Source/files)
+
+## Plugins
+
+[Source NetBeans Plugin]( https://github.com/iconmaster5326/SourceNetbeansPlugin)
+
+[Source SciTE Plugin]( https://github.com/iconmaster5326/SourceSciTEPlugin)
