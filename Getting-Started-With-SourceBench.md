@@ -15,4 +15,4 @@ SourceBench is a simple GUI application to compile/run Source programs in. It's 
 
 ### SourceBox
 
-SourceBox works really well with SourceBench. It's almost an interactive Source interpreter! Learn how to install SourceBox [SourceBox](Getting Started With SourceBox).
+SourceBox works really well with SourceBench. It's almost an interactive Source interpreter! Learn how to install SourceBox [here](Getting Started With SourceBox).
