@@ -20,6 +20,8 @@ Source is a compiled programming language designed to cross-compile. It compiles
 
 [**Core Libraries**]( Core Libraries) ([core]( core) [math]( math) [system]( system) [io]( io) [fs]( fs) [buffer]( buffer) [pointer]( pointer) [complex]( complex) [random]( random) [regex]( regex))
 
+[**Data Types**]( Data Types) ()
+
 ## Downloads
 
 [**Source command line**]( https://drone.io/github.com/iconmaster5326/Source/files)
