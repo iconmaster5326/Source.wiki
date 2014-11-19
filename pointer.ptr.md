@@ -8,8 +8,8 @@ _This page contains references to content that is not currently implemented. As 
 
 ### Static Fields
 
-* [null][pointer.ptr.null]: A pointer that points to nothing.
+* [null]( pointer.ptr.null): A pointer that points to nothing.
 
 ### Fields
 
-* [val][pointer.ptr.val]: Use this to get/set the value that this pointer is pointing to.
+* [val]( pointer.ptr.val): Use this to get/set the value that this pointer is pointing to.
