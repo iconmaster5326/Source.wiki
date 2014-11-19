@@ -17,6 +17,7 @@ As per Source specifications, all Source platforms will have to implement (or at
 ### Limitations
 
 Some platforms are more limited than others. For instance, HPPL has no concept of a file system. Therefore, not all platforms can support all libraries. A good Source platform will either
+
 1. Emulate the concept as well as it can
 2. Give an error compile-time
 3. Implement the functions, but make them all do nothing
