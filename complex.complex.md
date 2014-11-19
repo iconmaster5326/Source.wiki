@@ -8,8 +8,9 @@ See [complex._new]( complex.complex._new).
 
 ### Functions
 
-* [real]( complex.complex.real): Returns the real part.
-* [imag]( complex.complex.imag): Returns the imaginary part.
-* [conj]( complex.complex.conj): Returns the complex conjugate.
-* [arg]( complex.complex.arg): Returns the complex argument.
-* [sign]( complex.complex.sign): Returns the sign.
+* from [complex]( complex):
+ * [real]( complex.complex.real): Returns the real part.
+ * [imag]( complex.complex.imag): Returns the imaginary part.
+ * [conj]( complex.complex.conj): Returns the complex conjugate.
+ * [arg]( complex.complex.arg): Returns the complex argument.
+ * [sign]( complex.complex.sign): Returns the sign.
