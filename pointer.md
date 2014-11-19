@@ -11,7 +11,7 @@ _This page contains references to content that is not currently implemented. As 
 
 ### Functions
 
-None.
+* [ref]( pointer.ref): Creates a reference to a variable name compile-time.
 
 ### Fields
 
