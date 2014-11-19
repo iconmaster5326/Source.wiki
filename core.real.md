@@ -4,11 +4,7 @@ _This page contains references to content that is not currently implemented. As 
 
 **real** is a data type from the [core]( core) package. It inherits from [?]( core.%3F-(type)). It represents a floating-point value of a system-specified size.
 
-### Functions
-
-None.
-
-### Fields
+### Static Fields
 
 * From [core]( core):
  * [maxValue]( core.real.maxValue): Positive infinity.
