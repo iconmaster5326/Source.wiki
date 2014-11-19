@@ -3,16 +3,16 @@ _This page contains references to content that is not currently implemented. As 
 ### The Core Libraries
 
 As per Source specifications, all Source platforms will have to implement (or at least include no-op references to) a set of core libraries. The set of libraries are as follows:
-* core: The core library. Imported into all Source projects without an import statement.
-* math: The basic math library.
-* system: Miscellaneous system functions, like exiting, environment variables, and time access.
-* io: Basic file read/write support.
-* fs: Advanced file system operations, like directory manipulation, renaming, etc.
-* buffer: A library giving a "raw memory" data type. The 'malloc' of Source.
-* pointer: Variable and function pointer support.
-* complex: Simple manipulation of complex numbers.
-* random: Access to a RNG.
-* regex: Simple support for regular expressions
+* [core]( core): The core library. Imported into all Source projects without an import statement.
+* [math]( math): The basic math library.
+* [system]( system): Miscellaneous system functions, like exiting, environment variables, and time access.
+* [io]( io): Basic file read/write support.
+* [fs]( fs): Advanced file system operations, like directory manipulation, renaming, etc.
+* [buffer]( buffer): A library giving a "raw memory" data type. The 'malloc' of Source.
+* [pointer]( pointer): Variable and function pointer support.
+* [complex]( complex): Simple manipulation of complex numbers.
+* [random]( random): Access to a RNG.
+* [regex]( regex): Simple support for regular expressions
 
 ### Limitations
 
