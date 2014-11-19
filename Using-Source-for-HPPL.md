@@ -38,6 +38,7 @@ Now, you can go into your calculator itself and run it either from the Program m
 Because of the fact that HPPL is a BASIC language on a limited platform, not all standard Source libraries are not included in the HPPL platform. When compiling to HPPL, you cannot use the following packages:
 * io
 * fs
+
 Also, there may be some rare cases where changing an array does not update references to that array. Be warned when passing arrays around!
 
 ### HPPL-Specific Libraries
