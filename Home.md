@@ -14,13 +14,15 @@ Source is a compiled programming language designed to cross-compile. It compiles
 
 ## Tutorials
 
-[**Using Source for HPPL**]( Using Source for HPPL)
+Coming soon!
 
 ## Documentation
 
 [**Core Libraries**]( Core Libraries) ([core]( core) [math]( math) [system]( system) [io]( io) [fs]( fs) [buffer]( buffer) [pointer]( pointer) [complex]( complex) [random]( random) [regex]( regex))
 
 [**Data Types**]( Data Types) ([?]( core.%3F-(type)) [int]( core.int) [real]( core.real) [bool]( core.bool) [string]( core.string) [array]( core.array) [list]( core.list) [map]( core.map) [file]( io.file) [path]( fs.path) [buffer]( buffer.buffer) [ptr]( pointer.ptr) [fptr]( pointer.fptr) [complex]( complex.complex) [rng]( random.rng))
+
+[**Source for HPPL**]( Using Source for HPPL)
 
 ## Downloads
 
