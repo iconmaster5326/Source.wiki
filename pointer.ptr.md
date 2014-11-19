@@ -1,6 +1,6 @@
 _This page contains references to content that is not currently implemented. As such, any and all content may be subject to change without warning._
 
-**ptr** is a data type from the [pointer]( io) package. It inherits from [?]( core.%3F-(type)). It represents a pointer to a variable.
+**ptr** is a data type from the [pointer]( pointer) package. It inherits from [?]( core.%3F-(type)). It represents a pointer to a variable.
 
 ### Type Parameters
 
