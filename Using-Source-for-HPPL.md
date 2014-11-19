@@ -10,7 +10,7 @@ By default, Source will compile your programs into HPPL for you. The purpose of 
 
 You compile to HPPL like you do to any other platform. Just write Source and run it through Source.jar to get HPPL output.
 
-However, by default, you can't run any of the code you compile. In HPPL, functions and fields can be exported. An exported function is one that other programs and the user can invoke. Basically, it's like attaching @main to a function, except you can do it for multiple functions.
+However, by default, you can't run any of the code you compile. In HPPL, functions and fields can be exported. An exported function is one that other programs and the user can invoke. Basically, it's like attaching [@main]( @main) to a function, except you can do it for multiple functions.
 
 To make sure a function in Source is exported in HPPL, you use the [@export]( @export) directive. Put if before a function or field to expose it to the user. For example:
 
@@ -23,7 +23,7 @@ To make sure a function in Source is exported in HPPL, you use the [@export]( @e
     	return "you will never see this."
     }
 
-Creates two functions in HPPL. The user can invoke canCall but not cannotCall.
+Creates two functions in HPPL. The user can invoke `canCall` but not `cannotCall`.
 
 ### Running Compiled HPPL
 
