@@ -14,6 +14,8 @@ Source is a compiled programming language designed to cross-compile. It compiles
 
 ## Tutorials
 
+[Using Source for HPPL]( Using Source for HPPL)
+
 ## Documentation
 
 ## Downloads
