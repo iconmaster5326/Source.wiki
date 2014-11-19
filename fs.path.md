@@ -30,5 +30,6 @@ See [path._new]( fs.path._new).
 
 * Castable from:
  * [string]( core.string): Converts a string to the path the string represents.
+
 * Castable to:
  * [string]( core.string): Converts a path to the string of the path.
