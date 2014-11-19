@@ -13,6 +13,7 @@ You compile to HPPL like you do to any other platform. Just write Source and run
 However, by default, you can't run any of the code you compile. In HPPL, functions and fields can be exported. An exported function is one that other programs and the user can invoke. Basically, it's like attaching @main to a function, except you can do it for multiple functions.
 
 To make sure a function in Source is exported in HPPL, you use the @export directive. Put if before a function or field to expose it to the user. For example:
+
     @export
     function canCall() {
     	return "you called me!"
@@ -21,6 +22,7 @@ To make sure a function in Source is exported in HPPL, you use the @export direc
     function cannotCall() {
     	return "you will never see this."
     }
+
 Creates two functions in HPPL. The user can invoke canCall but not cannotCall.
 
 ### Running Compiled HPPL
@@ -36,9 +38,9 @@ Now, you can go into your calculator itself and run it either from the Program m
 ### Limitations of HPPL
 
 Because of the fact that HPPL is a BASIC language on a limited platform, not all standard Source libraries are not included in the HPPL platform. When compiling to HPPL, you cannot use the following packages:
-* io
-* fs
-* regex
+* [io]( io)
+* [fs]( fs)
+* [regex]( regex)
 
 Also, there may be some rare cases where changing an array does not update references to that array. Be warned when passing arrays around!
 
