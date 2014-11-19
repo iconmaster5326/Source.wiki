@@ -12,7 +12,7 @@ You compile to HPPL like you do to any other platform. Just write Source and run
 
 However, by default, you can't run any of the code you compile. In HPPL, functions and fields can be exported. An exported function is one that other programs and the user can invoke. Basically, it's like attaching @main to a function, except you can do it for multiple functions.
 
-To make sure a function in Source is exported in HPPL, you use the @export directive. Put if before a function or field to expose it to the user. For example:
+To make sure a function in Source is exported in HPPL, you use the [@export]( @export) directive. Put if before a function or field to expose it to the user. For example:
 
     @export
     function canCall() {
@@ -47,8 +47,8 @@ Also, there may be some rare cases where changing an array does not update refer
 ### HPPL-Specific Libraries
 
 When compiling to HPPL, you have the following packages to use to interact with the HPPL environment:
-* prime.draw: A library for screen manipulation.
-* prime.io: A library for input acsess, waiting, and dialogs.
+* [prime.draw]( prime.draw): A library for screen manipulation.
+* [prime.io]( prime.io): A library for input acsess, waiting, and dialogs.
 
 ### SourceBox Support for HPPL
 
