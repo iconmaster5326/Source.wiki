@@ -2,7 +2,7 @@ _This page contains references to content that is not currently implemented. As 
 
 ### Overview
 
-**array** is a data type from the [core]( core) package. It inherits from [?]( core.%3F-(type)). It represents a length-terminated array of values of the same type.
+**array** is a data type from the [core]( core) package. It inherits from [?]( core.%3F-(type)). It represents a length-terminated array of values of the same type. Arrays in Source are 1-indexed.
 
 ### Type Parameters
 
