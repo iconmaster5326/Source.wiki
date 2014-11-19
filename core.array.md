@@ -27,6 +27,12 @@ See [array._new]( core.array._new).
  * [fill]( core.array.fill): Sets all elements of this array to a given value.
  * [join]( core.array.join): Returns a array that is the combination of copies of the 2 argument arrays.
 
+### Iterators
+
+* From [core]( core):
+ * [pairs]( core.array.pairs): Iterates over each item in this array, giving the index and the value.
+ * [revpairs]( core.array.revpairs): Like pairs, but in reverse.
+
 ### Properties
 
 * Castable from:
