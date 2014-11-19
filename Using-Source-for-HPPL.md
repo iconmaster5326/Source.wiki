@@ -49,4 +49,4 @@ When compiling to HPPL, you have the following packages to use to interact with 
 
 ### SourceBox Support for HPPL
 
-SourceBox can run Source programs using HPPL-specific packages! However, support is currently limited, and not all function are yet implemented.
+SourceBox can run Source programs using HPPL-specific packages! However, support is currently limited, and not all functions are yet implemented.
