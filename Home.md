@@ -6,30 +6,30 @@ Source is a compiled programming language designed to cross-compile. It compiles
 
 ## Quick Links
 
-[Getting Started With Source]( Getting Started With Source)
+[**Getting Started With Source**]( Getting Started With Source)
 
-[Getting Started With SourceBench]( Getting Started With SourceBench)
+[**Getting Started With SourceBench**]( Getting Started With SourceBench)
 
-[Getting Started With SourceBox]( Getting Started With SourceBox)
+[**Getting Started With SourceBox**]( Getting Started With SourceBox)
 
 ## Tutorials
 
-[Using Source for HPPL]( Using Source for HPPL)
+[**Using Source for HPPL**]( Using Source for HPPL)
 
 ## Documentation
 
-[Core Libraries]( Core Libraries)
+[**Core Libraries**]( Core Libraries) ([core]( core) [math]( math) [system]( system) [io]( io) [fs]( fs) [buffer]( buffer) [pointer]( pointer) [complex]( complex) [random]( random) [regex]( regex))
 
 ## Downloads
 
-[Source command line]( https://drone.io/github.com/iconmaster5326/Source/files)
+[**Source command line**]( https://drone.io/github.com/iconmaster5326/Source/files)
 
-[SourceBench]( https://drone.io/github.com/iconmaster5326/SourceBench/files)
+[**SourceBench**]( https://drone.io/github.com/iconmaster5326/SourceBench/files)
 
-[SourceBox]( https://drone.io/github.com/iconmaster5326/Source/files)
+[**SourceBox**]( https://drone.io/github.com/iconmaster5326/Source/files)
 
 ## Plugins
 
-[Source NetBeans Plugin]( https://github.com/iconmaster5326/SourceNetbeansPlugin)
+[**Source NetBeans Plugin**]( https://github.com/iconmaster5326/SourceNetbeansPlugin)
 
-[Source SciTE Plugin]( https://github.com/iconmaster5326/SourceSciTEPlugin)
+[**Source SciTE Plugin**]( https://github.com/iconmaster5326/SourceSciTEPlugin)
