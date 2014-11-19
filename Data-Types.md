@@ -1,0 +1,28 @@
+Every Source object may just be a number (literal or pointer), but Source is able to work with data in different ways. Source uses a robust type system that's automatic, flexible, and easily compilable. Any Source library can add their own data types to the system.
+
+### Standard Package Types
+
+* From [core]( core):
+ * [?]( core.%3F-(type)): The base data type for all Source objects. It's the 'Object' or '*void' of Source.
+ * [int]( core.int): The integer data type.
+ * [real]( core.real): The floating-point data type.
+ * [bool]( core.bool): The boolean data type.
+ * [string]( core.string): The string data type.
+ * [array[T]]( core.array): A static-length, length-delineated array type.
+ * [list[T]]( core.list): A variable-length array type.
+ * [map[K,V]]( core.map): A variable-length map type.
+* from [io]( io):
+ * [file]( io.file): A file handle.
+ * [open_mode]( io.open_mode): An enum representing the file opening mode.
+* from [fs]( fs):
+ * [path]( fs.path): A reference to a possible file system location.
+ * [attribute]( fs.attribute): An enum representing a file attribute.
+* from [buffer]( buffer):
+ * [buffer]( buffer.buffer): An allocated area of memory.
+* from [pointer]( pointer):
+ * [ptr[V]]( pointer.ptr): A pointer to a variable.
+ * [fptr[F,A...]]( pointer.fptr): A pointer to a function.
+* from [complex]( complex):
+ * [complex]( complex.complex): A complex number.
+* from [random]( random):
+ * [rng]( random.rng): A random number generator.
