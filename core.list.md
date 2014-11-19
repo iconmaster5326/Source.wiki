@@ -2,7 +2,7 @@ _This page contains references to content that is not currently implemented. As 
 
 ### Overview
 
-**list** is a data type from the [core]( core) package. It inherits from [?]( core.%3F-(type)). It represents a variable-length list of values of the same type.
+**list** is a data type from the [core]( core) package. It inherits from [?]( core.%3F-(type)). It represents a variable-length list of values of the same type. Lists in Source are 1-indexed.
 
 ### Type Parameters
 
