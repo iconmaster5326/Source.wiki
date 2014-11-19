@@ -4,7 +4,7 @@ Welcome to the Source wiki! Learn how to get started with Source here.
 
 Source is a compiled programming language designed to cross-compile. It compiles into SIL, a bytecode language, which then can be ported to many different platforms. Source can also be interpreted.
 
-## Quick Links
+## Getting Started
 
 [**Getting Started With Source**]( Getting Started With Source)
 
