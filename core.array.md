@@ -6,7 +6,7 @@ _This page contains references to content that is not currently implemented. As 
 
 ### Type Parameters
 
-* T: The type of the items this array contains.
+* `T`: The type of the items this array contains.
  
 ### Constructor
 
