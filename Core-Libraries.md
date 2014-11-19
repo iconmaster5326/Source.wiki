@@ -12,7 +12,7 @@ As per Source specifications, all Source platforms will have to implement (or at
 * [pointer]( pointer): Variable and function pointer support.
 * [complex]( complex): Simple manipulation of complex numbers.
 * [random]( random): Access to a RNG.
-* [regex]( regex): Simple support for regular expressions
+* [regex]( regex): Simple support for regular expressions.
 
 ### Limitations
 
