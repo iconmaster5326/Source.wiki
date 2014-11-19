@@ -44,7 +44,7 @@ Also, there may be some rare cases where changing an array does not update refer
 ### HPPL-Specific Libraries
 
 When compiling to HPPL, you have the following packages to use to interact with the HPPL environment:
-* prime.draw: A library for screen manipulation
+* prime.draw: A library for screen manipulation.
 * prime.io: A library for input acsess, waiting, and dialogs.
 
 ### SourceBox Support for HPPL
