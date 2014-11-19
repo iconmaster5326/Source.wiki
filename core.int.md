@@ -4,11 +4,7 @@ _This page contains references to content that is not currently implemented. As 
 
 **int** is a data type from the [core]( core) package. It inherits from [?]( core.%3F-(type)). It represents a signed integer of system-specified length.
 
-### Functions
-
-None.
-
-### Fields
+### Static Fields
 
 * From [core]( core):
  * [maxValue]( core.int.maxValue): The maximum possible integer value.
