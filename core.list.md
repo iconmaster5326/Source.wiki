@@ -39,8 +39,9 @@ See [list._new]( core.list._new).
 
 ### Iterators
 
-* [pairs]( core.list.pairs): Iterates over each item in this list, giving the index and the value.
-* [revpairs]( core.list.revpairs): Like pairs, but in reverse.
+* From [core]( core):
+ * [pairs]( core.list.pairs): Iterates over each item in this list, giving the index and the value.
+ * [revpairs]( core.list.revpairs): Like pairs, but in reverse.
 
 ### Properties
 
