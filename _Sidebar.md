@@ -33,4 +33,4 @@
 * [ptr]( pointer.ptr)
 * [fptr]( pointer.fptr)
 * [complex]( complex.complex)
-* [rng]( random.rng))
+* [rng]( random.rng)
