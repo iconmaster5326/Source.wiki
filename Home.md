@@ -22,11 +22,13 @@ Coming soon!
 
 [**Data Types**]( Data Types) ([?]( core.%3F-(type)) [int]( core.int) [real]( core.real) [bool]( core.bool) [string]( core.string) [array]( core.array) [list]( core.list) [map]( core.map) [file]( io.file) [path]( fs.path) [buffer]( buffer.buffer) [ptr]( pointer.ptr) [fptr]( pointer.fptr) [complex]( complex.complex) [rng]( random.rng))
 
+**[Overloadable Operators]( Overloadable Operators)**
+
 [**Source for HPPL**]( Using Source for HPPL)
 
 ## For Developers
 
-[Generic Source Platform]( Generic Source Platform)
+**[Generic Source Platform]( Generic Source Platform)**
 
 ## Downloads
 
