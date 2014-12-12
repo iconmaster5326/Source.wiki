@@ -8,12 +8,15 @@ _This page contains references to content that is not currently implemented. As 
 
 * [?]( core.%3F-(type)): The base data type for all Source objects. It's the 'Object' or '*void' of Source.
 * [int]( core.int): The integer data type.
+ * [int8]( core.int8), [int16]( core.int16), [int32]( core.int32): Specific sizes of integers.
 * [real]( core.real): The floating-point data type.
+ * [real16]( core.real16), [real32]( core.real32): Specific sizes of reals.
 * [bool]( core.bool): The boolean data type.
 * [string]( core.string): The string data type.
+* [char]( core.char): The character data type.
 * [array[T]]( core.array): A static-length, length-delineated array type.
 * [list[T]]( core.list): A variable-length array type.
-* [map[K,V]]( core.map): A variable-length map type.
+* [map[V]]( core.map): A variable-length map type.
 
 ### Functions
 
