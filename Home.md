@@ -24,6 +24,10 @@ Coming soon!
 
 [**Source for HPPL**]( Using Source for HPPL)
 
+## For Developers
+
+[Generic Source Platform]( Generic Source Platform)
+
 ## Downloads
 
 [**Source command line**]( https://drone.io/github.com/iconmaster5326/Source/files)
