@@ -13,7 +13,7 @@ Every Source object may just be a number (literal or pointer), but Source is abl
  * [char]( core.char): The character data type.
  * [array[T]]( core.array): A static-length, length-delineated array type.
  * [list[T]]( core.list): A variable-length array type.
- * [map[K,V]]( core.map): A variable-length map type.
+ * [map[V]]( core.map): A variable-length map type.
 * from [io]( io):
  * [file]( io.file): A file handle.
  * [open_mode]( io.open_mode): An enum representing the file opening mode.
