@@ -29,6 +29,7 @@ Coming soon!
 ## For Developers
 
 **[Generic Source Platform]( Generic Source Platform)**
+**[SIL Instruction Format]( SIL Instruction Format)**
 
 ## Downloads
 
