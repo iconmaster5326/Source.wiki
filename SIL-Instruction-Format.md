@@ -84,3 +84,9 @@ Specifies what iterator a FOR loop will employ. F is the name of the iterator. R
 ### ENDB
 Format: **ENDB**  
 Ends a block construct.
+### BRK
+Format: **BRK**  
+Breaks out of a loop construct.
+### CONT
+Format: **CONT**  
+Cycles in a loop construct.
