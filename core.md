@@ -8,9 +8,9 @@ _This page contains references to content that is not currently implemented. As 
 
 * [?]( core.%3F): The base data type for all Source objects. It's the 'Object' or '*void' of Source.
 * [int]( core.int): The integer data type.
- * [int8]( core.int8), [int16]( core.int16), [int32]( core.int32): Specific sizes of integers.
+ * [int8]( core.int8), [int16]( core.int16), [int32]( core.int32), [int64]( core.int64): Specific sizes of integers.
 * [real]( core.real): The floating-point data type.
- * [real16]( core.real16), [real32]( core.real32): Specific sizes of reals.
+ * [real32]( core.real32), [real64]( core.real64): Specific sizes of reals.
 * [bool]( core.bool): The boolean data type.
 * [string]( core.string): The string data type.
 * [char]( core.char): The character data type.
