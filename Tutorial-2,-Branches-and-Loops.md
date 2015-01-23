@@ -14,6 +14,22 @@ function ifExample() {
 }
 </pre>
 
+We have chained elseif branches as well:
+<pre>
+function elseifExample() {
+    local x = 1
+    if x==1 {
+        //code
+    } elseif x==2 {
+        //more code
+    } elseif x<0 {
+        //even more code
+    } else {
+        //last bit of code
+    }
+}
+</pre>
+
 Source has booleans as a specific type, and uses boolean operators:
 <pre>
 function booleanExample() {
