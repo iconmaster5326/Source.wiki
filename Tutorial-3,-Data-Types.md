@@ -1,4 +1,4 @@
-Source is a strictly typed language. All the data types it uses must be lined up to the compiler. However, Source gives you extreme flexibility in typing; most type data is referenced in Source.
+Source is a strictly typed language. All the data types it uses must be lined up to the compiler. However, Source gives you extreme flexibility in typing; most type data is inferenced in Source.
 
 However, if you want to work with types, you can use the `as` keyword:
 <pre>
