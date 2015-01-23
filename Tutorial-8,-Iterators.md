@@ -47,3 +47,19 @@ iterator list.pairs[T](li as list[T]) as (int,T) {
     }
 }
 </pre>
+
+One last note: there is an overload iterator as well. When an object instead of an iterator is given to a for loop, it uses the type function `_iter`:
+<pre>
+@main
+function countUp() {
+    for num in 5 {
+        print(num)
+    }
+}
+
+iterator int._iter(n as int) as (int) {
+    for i as int in range(1,n) {
+        return i
+    }
+}
+</pre>
