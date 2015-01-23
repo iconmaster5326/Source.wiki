@@ -40,7 +40,7 @@ Source also has loops. Here is a while loop:
 <pre>
 function whileExample() {
     local iter = 1
-    while iter < 10 {
+    while iter &lt; 10 {
         print(iter)
         iter += 1
     }
@@ -55,7 +55,7 @@ function repeatExample() {
     repeat {
         print(iter)
         iter += 1
-    } until iter > 10
+    } until iter &gt; 10
 }
 </pre>
 
