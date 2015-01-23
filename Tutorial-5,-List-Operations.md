@@ -91,4 +91,4 @@ function forEach() {
 }
 </pre>
 
-You can also make your own custom set of iteration variables with a iterator function, but more on that in a lter tutorial.
+You can also make your own custom set of iteration variables with a iterator function, but more on that in a later tutorial.
