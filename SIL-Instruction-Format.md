@@ -16,10 +16,13 @@ Format: **MOVN R0 N**
 Moves the number N into R0.
 ### MOVS
 Format: **MOVS R0 S**  
-Moves the literal string S into R0.
+Moves the literal [string]( core.string) S into R0.
 ### MOVL
 Format: **MOVL R0 I1 I2 I3...**  
-Creates a list containing I1,I2,I3... and puts it in R0.
+Creates a [list]( core.list) containing I1,I2,I3... and puts it in R0.
+### MOVA
+Format: **MOVA R0 I1 I2 I3...**  
+Creates an [array]( core.array) containing I1,I2,I3... and puts it in R0.
 ### BEGIN
 Format: **BEGIN**  
 Creates a new lexical scope.
