@@ -2,7 +2,7 @@ _This page contains references to content that is not currently implemented. As 
 
 ### Overview
 
-**real** is a data type from the [core]( core) package. It inherits from [?]( core.%3F-(type)). It represents a floating-point value of a system-specified size.
+**real** is a data type from the [core]( core) package. It inherits from [real32]( core.real32). It represents a 32-bit floating-point value.
 
 ### Static Fields
 
