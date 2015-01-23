@@ -6,7 +6,7 @@ _This page contains references to content that is not currently implemented. As 
 
 ### Data Types
 
-* [?]( core.%3F-(type)): The base data type for all Source objects. It's the 'Object' or '*void' of Source.
+* [?]( core.?): The base data type for all Source objects. It's the 'Object' or '*void' of Source.
 * [int]( core.int): The integer data type.
  * [int8]( core.int8), [int16]( core.int16), [int32]( core.int32): Specific sizes of integers.
 * [real]( core.real): The floating-point data type.
@@ -23,7 +23,7 @@ _This page contains references to content that is not currently implemented. As 
 * [print]( core.print): Prints an (optionally) newline-terminated string to standard output.
 * [input]( core.input): Reads a string from standard input.
 * [error]( core.error): Generates an error.
-* [?]( core.%3F-(function)): An equivalent to the if-then-else ternary operator.
+* [ifte]( core.ifte): An equivalent to the if-then-else ternary operator.
 * [typeof]( core.typeof): Generates the data type of object compile-time.
 * [sizeof]( core.sizeof): Gives the size of a data type in bytes compile-time.
 * [range]( core.range): Generates a list of values between two numbers.
