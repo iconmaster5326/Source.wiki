@@ -22,7 +22,7 @@ function elseifExample() {
         //code
     } elseif x==2 {
         //more code
-    } elseif x<0 {
+    } elseif x&lt;0 {
         //even more code
     } else {
         //last bit of code
