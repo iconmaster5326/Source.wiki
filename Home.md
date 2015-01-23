@@ -18,6 +18,7 @@ Source is a compiled programming language designed to cross-compile. It compiles
 2. [**Branches and Loops**]( Tutorial 2, Branches and Loops)
 3. [**Data Types**]( Tutorial 3, Data Types)
 4. [**Directives**]( Tutorial 4, Directives)
+5. [**List Operations**]( Tutorial 5, List Operations)
 
 ## Documentation
 
