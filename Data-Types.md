@@ -3,7 +3,7 @@ Every Source object may just be a number (literal or pointer), but Source is abl
 ### Standard Package Types
 
 * From [core]( core):
- * [?]( core.%3F-(type)): The base data type for all Source objects. It's the 'Object' or '*void' of Source.
+ * [?]( core.%3F): The base data type for all Source objects. It's the 'Object' or '*void' of Source.
  * [int]( core.int): The integer data type.
    * [int8]( core.int8), [int16]( core.int16), [int32]( core.int32): Specific sizes of integers.
  * [real]( core.real): The floating-point data type.
