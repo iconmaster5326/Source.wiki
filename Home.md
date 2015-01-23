@@ -21,7 +21,7 @@ Source is a compiled programming language designed to cross-compile. It compiles
 5. [**List Operations**]( Tutorial 5, List Operations)
 6. [**Type Functions**]( Tutorial 6, Type Functions)
 7. [**Parameterization**]( Tutorial 7, Parameterization)
-
+7. [**Iterators**]( Tutorial 8, Iterators)
 
 ## Documentation
 
