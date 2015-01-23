@@ -2,7 +2,7 @@ _This page contains references to content that is not currently implemented. As 
 
 ### Overview
 
-**int** is a data type from the [core]( core) package. It inherits from [?]( core.%3F-(type)). It represents a signed integer of system-specified length.
+**int** is a data type from the [core]( core) package. It inherits from [int32]( core.int32). It represents a signed 32-bit integer.
 
 ### Static Fields
 
