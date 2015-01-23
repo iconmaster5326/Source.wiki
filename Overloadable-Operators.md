@@ -25,8 +25,14 @@ In Source, just about any operator can be easily overridden for your own data ty
  * `_or`: The `or` operator.
  * `_not`: The `not` operator.
 * Other:
+ * `_cast`: The `to` operator.
+
+## Indexing
  * `_getindex`: Called when you read an index of an object of the given type.
  * `_setindex`: Called when you write to an index of an object of the given type.
+
+## Iterators
+ * `_iter`: Called when a non-iterator is given after the `in` in a for loop.
 
 ## Examples
 
