@@ -72,15 +72,12 @@ While R0 is true, execute the ENDB-enclosing code.
 ### REP
 Format: **REP R0**  
 Execute the ENDB-enclosing code until R0 is false.
-### FORR
-Format: **FORR I N R0 R1 [R2]**  
-For I from R0 to R1 (optionally with step R2), execute the ENDB-enclosing code. N is the loop direction; 1 is upwards, -1 is downwards, and 0 is unknown.
-### FORE
-Format: **FORE V R0**  
-For V in R0, execute the ENDB-enclosing code.
-### FORC
-Format: **FORC F A0 A1 A2... R0 R1 R2...**  
-Executes the custom iterator F, given arguments A0,A1,A2... and putting yields into R0,R1,R2...
+### FOR
+Format: **FOR R0 R1 R2...**  
+Begins a for loop, with data given from the above ITER opcode. R0, R1, etc. are the iteration variables. The function of FOR is undefined if there is no ITER operation above it.
+### ITER
+Format: **ITER F R0 R1 R2...**  
+Specifies what iterator a FOR loop will employ. F is the name of the iterator. R0, R1, etc. are the arguments to the iterator. The function of ITER is undefined if there is no FOR operation below it.
 ### ENDB
 Format: **ENDB**  
 Ends a block construct.
