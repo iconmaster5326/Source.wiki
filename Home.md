@@ -14,7 +14,7 @@ Source is a compiled programming language designed to cross-compile. It compiles
 
 ## Tutorials
 
-1. [**Functions and Variables**]( Tutorial: Functions and Variables)
+1. [**Functions and Variables**]( Tutorial 1, Functions and Variables)
 
 ## Documentation
 
