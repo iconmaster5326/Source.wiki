@@ -37,3 +37,7 @@ See [array._new]( core.array._new).
 
 * Castable from:
  * [list]( core.list): Turns a list into an array, making the length static.
+
+* Is indexable:
+ * [Get]( core.array._getindex): Gets the ith item in this array.
+ * [Set]( core.array._setindex): Sets the ith item in this array.
