@@ -26,3 +26,9 @@ See [map._new]( core.map._new).
 * From [core]( core):
  * [keys]( core.map.keys): Iterates over the keys in this map.
  * [values]( core.map.values): Iterates over the values in this map.
+
+### Properties
+
+* Is indexable:
+ * [Get]( core.map._getindex): Gets a value in the map.
+ * [Set]( core.map._setindex): Sets a value in the map.
