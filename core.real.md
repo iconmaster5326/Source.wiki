@@ -7,7 +7,6 @@ _This page contains references to content that is not currently implemented. As 
 ### Static Fields
 
 * From [core]( core):
-* From [core]( core):
  * [MAX_VALUE]( core.real.MAX_VALUE): The maximum possible real value.
  * [MIN_VALUE]( core.real.MIN_VALUE): The minimum possible real value.
  * [MAX_EXP]( core.real.MAX_EXP): The maximum possible real exponent.
