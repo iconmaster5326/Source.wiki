@@ -18,7 +18,6 @@ See [string._new]( core.string._new).
  * [replace]( core.string.replace): Replaces a range of values in an string with new values.
  * [lower]( core.string.lower): Converts a string to lowercase.
  * [upper]( core.string.upper): Converts a string to uppercase.
- * [chars]( core.string.chars): Returns a list of characters that compose this string.
 
 ### Properties
 
