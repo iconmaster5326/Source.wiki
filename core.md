@@ -26,7 +26,6 @@ _This page contains references to content that is not currently implemented. As 
 * [ifte]( core.ifte): An equivalent to the if-then-else ternary operator.
 * [typeof]( core.typeof): Generates the data type of object compile-time.
 * [sizeof]( core.sizeof): Gives the size of a data type in bytes compile-time.
-* [range]( core.range): Generates a list of values between two numbers.
 
 ### Fields
 
@@ -35,3 +34,4 @@ None.
 ### Iterators
 
 * [range]( core.range): Iterates a certain number of times.
+* [revrange]( core.revrange): Like range, but in reverse.
