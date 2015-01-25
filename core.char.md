@@ -4,7 +4,11 @@ _This page contains references to content that is not currently implemented. As 
 
 ### Functions
 
-None.
+* [isDigit]( core.char.isDigit): Returns whether or not a character is a digit.
+* [isLetter]( core.char.isLetter): Returns whether or not a character is a letter.
+* [isAlhpanumeric]( core.char.isAlhpanumeric): Returns whether or not a character is alhpanumeric.
+* [isSymbol]( core.char.isSymbol): Returns whether or not a character is a symbol.
+* [isControl]( core.char.isControl): Returns whether or not a character is a control character.
 
 ### Properties
 
