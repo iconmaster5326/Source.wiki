@@ -47,3 +47,7 @@ See [list._new]( core.list._new).
 
 * Castable from:
  * [array]( core.array): Turns an array into an list, making the length dynamic.
+
+* Is indexable:
+ * [Get]( core.list._getindex): Gets the ith item in this list.
+ * [Set]( core.list._setindex): Sets the ith item in this list.
