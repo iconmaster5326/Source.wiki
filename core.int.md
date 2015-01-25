@@ -7,8 +7,8 @@ _This page contains references to content that is not currently implemented. As 
 ### Static Fields
 
 * From [core]( core):
- * [maxValue]( core.int.maxValue): The maximum possible integer value.
- * [minValue]( core.int.minValue): The minimum possible integer value.
+ * [MAX_VALUE]( core.int.MAX_VALUE): The maximum possible integer value.
+ * [MIN_VALUE]( core.int.MIN_VALUE): The minimum possible integer value.
 
 ### Properties
 
