@@ -9,6 +9,7 @@ _This page contains references to content that is not currently implemented. As 
 * [isAlhpanumeric]( core.char.isAlhpanumeric): Returns whether or not a character is alhpanumeric.
 * [isSymbol]( core.char.isSymbol): Returns whether or not a character is a symbol.
 * [isControl]( core.char.isControl): Returns whether or not a character is a control character.
+* [isSpace]( core.char.isSpace): Returns whether or not a character is whitespace.
 
 ### Properties
 
