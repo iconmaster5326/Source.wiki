@@ -7,10 +7,14 @@ _This page contains references to content that is not currently implemented. As 
 ### Static Fields
 
 * From [core]( core):
- * [maxValue]( core.real.maxValue): Positive infinity.
- * [minValue]( core.real.minValue): Negative infinity.
- * [maxExp]( core.ral.maxExp): The largest non-infinity real value.
- * [minExp]( core.real.minExp): The smallest non-zero real value.
+* From [core]( core):
+ * [MAX_VALUE]( core.real.MAX_VALUE): The maximum possible real value.
+ * [MIN_VALUE]( core.real.MIN_VALUE): The minimum possible real value.
+ * [MAX_EXP]( core.real.MAX_EXP): The maximum possible real exponent.
+ * [MIN_EXP]( core.real.MIN_EXP): The minimum possible real exponent.
+ * [INF]( core.real.INF): Positive infinity.
+ * [NEG_INF]( core.real.NEG_INF): Negative infinity.
+ * [NAN]( core.real.NAN): NaN.
 
 ### Properties
 
