@@ -26,6 +26,7 @@ See [array._new]( core.array._new).
  * [copy]( core.array.copy): Returns a shallow copy of this array or a section of this array.
  * [fill]( core.array.fill): Sets all elements of this array to a given value.
  * [join]( core.array.join): Returns a array that is the combination of copies of the 2 argument arrays.
+ * [replace]( core.array.replace): Replaces a range of values in an array with new values.
 
 ### Iterators
 
