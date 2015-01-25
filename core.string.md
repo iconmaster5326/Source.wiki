@@ -23,7 +23,10 @@ See [string._new]( core.string._new).
 ### Properties
 
 * Castable from:
- * [?]( core.%3F-(type)): Converts any object to a string representing it.
+ * [?]( core.%3F): Converts any object to a string representing it.
+* Castable to:
+ * [int]( core.int): Converts a string to an int. Can fail.
+ * [real]( core.real): Converts a string to a real. Can fail.
 * Is indexable:
  * [Get]( core.string._getindex): Given the index i, returns the ith character.
  * [Set]( core.string._setindex): Sets the character at the given index.
