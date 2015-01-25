@@ -8,4 +8,4 @@ _This page contains references to content that is not currently implemented. As 
 
 * From [core]( core):
  * [hash]( core.%3F.hash): Generates the hash code of an object.
- * [equals]( core.%3F.equals): A raw equality comparison test. Returns true only if both items share the same memory address.
+ * [free]( core.%3F.free): Frees this object from memory. Used mainly if GC is disabled.
