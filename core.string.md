@@ -15,7 +15,7 @@ See [string._new]( core.string._new).
  * [string.find]( core.string.find): Returns the index of a substring in this string, or -1 if not found.
  * [string.has]( core.string.has): Returns whether or not a substring is in this string.
  * [string.split]( core.string.split): Returns a list of strings delimited by a separator.
- * [string.replace]( core.string.replace): Replaces a substring of a string with another string.
+ * [string.replace]( core.string.replace): Replaces a range of values in an string with new values.
  * [string.lower]( core.string.lower): Converts a string to lowercase.
  * [string.upper]( core.string.upper): Converts a string to uppercase.
  * [string.chars]( core.string.chars): Returns a list of characters that compose this string.
