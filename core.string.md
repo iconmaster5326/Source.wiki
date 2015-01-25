@@ -18,7 +18,7 @@ See [string._new]( core.string._new).
  * [string.replace]( core.string.replace): Replaces a substring of a string with another string.
  * [string.lower]( core.string.lower): Converts a string to lowercase.
  * [string.upper]( core.string.upper): Converts a string to uppercase.
- * [string.chars]( core.string.chars): Returns a list of single-character strings that compose this string.
+ * [string.chars]( core.string.chars): Returns a list of characters that compose this string.
 
 ### Properties
 
@@ -27,3 +27,5 @@ See [string._new]( core.string._new).
 * Is indexable:
  * [Get]( core.string._getindex): Given the index i, returns the ith character.
  * [Set]( core.string._setindex): Sets the character at the given index.
+* Is iterable:
+ * [Iterate]( core.string._iter): Iterates over the characters in the string.
