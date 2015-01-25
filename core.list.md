@@ -27,7 +27,7 @@ See [list._new]( core.list._new).
  * [append]( core.list.append): Adds a new value to the end of this list.
  * [prepend]( core.list.prepend): Adds a new value to the beginning of this list.
  * [pop]( core.list.pop): Takes the last value off of this list and returns it.
- * [popFirst]( core.list.popFirst): Takes the first value off of this list and returns it.
+ * [head]( core.list.head): Takes the first value off of this list and returns it.
  * [insert]( core.list.insert): Inserts an item into this list at a given index.
  * [remove]( core.list.remove): Removes an item from this list at a given index and returns it.
  * [appendAll]( core.list.appendAll): Adds all the items from a list into this one from the end.
