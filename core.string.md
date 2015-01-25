@@ -1,6 +1,6 @@
 _This page contains references to content that is not currently implemented. As such, any and all content may be subject to change without warning._
 
-**string** is a data type from the [core]( core) package. It inherits from [?]( core.%3F). It represents an mutable array of characters.
+**string** is a data type from the [core]( core) package. It inherits from [?]( core.%3F). It represents a mutable array of characters.
 
 ### Constructors
 
