@@ -32,3 +32,5 @@ See [map._new]( core.map._new).
 * Is indexable:
  * [Get]( core.map._getindex): Gets a value in the map.
  * [Set]( core.map._setindex): Sets a value in the map.
+* Is iterable:
+ * [Iterate]( core.map._iter): Iterates over both keys and values.
