@@ -33,6 +33,7 @@ None.
 * [atanh]( math.atanh): The hyperbolic antitangent function.
 * [ceil]( math.ceil): The ceiling function.
 * [floor]( math.floor): The floor function.
+* [round]( math.floor): Rounds a number to an amount of decimal places.
 * [rad]( math.rad): Converts degrees to radians.
 * [deg]( math.deg): Converts radians to degrees.
 
