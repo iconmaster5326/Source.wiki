@@ -47,7 +47,7 @@ Also, there may be some rare cases where changing an array does not update refer
 ### HPPL-Specific Libraries
 
 When compiling to HPPL, you have the following packages to use to interact with the HPPL environment:
-* [prime.core]( prime.core): Core HPPL functions and access to HPPL globals.
+* [prime]( prime): Core HPPL functions and access to HPPL globals.
 * [prime.draw]( prime.draw): Functions for screen manipulation.
 * [prime.io]( prime.io): Functions for input acsess, waiting, and dialogs.
 * [prime.base]( prime.base): Functions for manipulating HPPL based integers.
