@@ -1,5 +1,3 @@
-_This page contains references to content that is not currently implemented. As such, any and all content may be subject to change without warning._
-
 ### Overview
 
 **math** is a standard Source package. It provides math functions more advanced than the standard Source operators.
