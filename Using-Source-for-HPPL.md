@@ -51,7 +51,7 @@ When compiling to HPPL, you have the following packages to use to interact with 
 * [prime.draw]( prime.draw): Functions for screen manipulation.
 * [prime.io]( prime.io): Functions for input acsess, waiting, and dialogs.
 * [prime.base]( prime.base): Functions for manipulating HPPL based integers.
-* [prime.base]( prime.units): Functions for manipulating HPPL units.
+* [prime.units]( prime.units): Functions for manipulating HPPL units.
 * [prime.matrix]( prime.matrix): Functions for manipulating HPPL matrices and vectors.
 * [prime.math]( prime.math): HPPL-exclusive mathematical functions.
 * [prime.apps]( prime.apps): Functions for manipulating the HPPL app system.
