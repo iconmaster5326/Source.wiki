@@ -1,5 +1,3 @@
-_This page contains references to content that is not currently implemented. As such, any and all content may be subject to change without warning._
-
 ### Overview
 
 **core** is a Source standard package. It is unique in being the package that is loaded on startup; any Source programs have access to it without an import statement. It contains general functions that are used often in Source; things like lists, strings, etc.
