@@ -9,10 +9,10 @@ In Source, just about any operator can be easily overridden for your own data ty
  * `_div`: The `/` operator.
  * `_mod`: The `%` operator.
  * `_pow`: The `^` operator.
- * `_bit_and`: The `&` operator.
- * `_bit_or`: The `|` operator.
+ * `_band`: The `&` operator.
+ * `_bor`: The `|` operator.
  * `_neg`: The unary `-` operator.
- * `_bit_not`: The `!` operator.
+ * `_bnot`: The `!` operator.
  * `_concat`: The `~` operator.
 * Boolean operators:
  * `_eq`: The `==` operator.
