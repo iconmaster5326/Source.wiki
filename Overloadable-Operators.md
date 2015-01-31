@@ -38,6 +38,9 @@ In Source, just about any operator can be easily overridden for your own data ty
 ## Iterators
  * `_iter`: Called when a non-iterator is given after the `in` in a for loop.
 
+## Types and Structs
+ * `_new`: Called when a new instance of a type is created.
+
 ## Examples
 
     function list._add(lst as list, other as list) {
