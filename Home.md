@@ -15,14 +15,14 @@ Source is a compiled programming language designed to cross-compile. It compiles
 ## Tutorials
 
 1. [**Functions and Variables**]( Tutorial, Functions and Variables)
-1. [**Branches and Loops**]( Tutorial 2, Branches and Loops)
-1. [**Data Types**]( Tutorial 3, Data Types)
-1. [**Directives**]( Tutorial 4, Directives)
-1. [**List Operations**]( Tutorial 5, List Operations)
-1. [**Type Functions**]( Tutorial 6, Type Functions)
-1. [**Parameterization**]( Tutorial 7, Parameterization)
-1. [**Iterators**]( Tutorial 8, Iterators)
-1. [**Custom Types**]( Tutorial 9, Custom Types)
+1. [**Branches and Loops**]( Tutorial, Branches and Loops)
+1. [**Data Types**]( Tutorial, Data Types)
+1. [**Directives**]( Tutorial, Directives)
+1. [**List Operations**]( Tutorial, List Operations)
+1. [**Type Functions**]( Tutorial, Type Functions)
+1. [**Parameterization**]( Tutorial, Parameterization)
+1. [**Iterators**]( Tutorial, Iterators)
+1. [**Custom Types**]( Tutorial, Custom Types)
 
 ## Documentation
 
