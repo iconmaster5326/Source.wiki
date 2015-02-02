@@ -53,7 +53,7 @@ function bitOps() {
     a = a & 16 //binary AND
     a = a | 2 //binary OR
     a = !a //binary NOT
-    a = a << 2 //shift left logical
+    a = a &lt;&lt; 2 //shift left logical
     a = a >> 4 //shift right logical
     a = a >>> 8 //shift right arithmetic
 }
