@@ -15,6 +15,6 @@ java -jar SourceLine.jar
 10. Amazing!
 11. Enter `function test() {\`. Mind the backslash!
 12. Enter another line of code like `print("test text")`. And another backslash.
-13. Add one last line: `}`.
+13. Add one last line: `}`. No backslash.
 14. Now, for the finale: Enter `test()`.
 15. Congratulations! You are now a SourceLine user. Type `:q` to exit when you get bored.
