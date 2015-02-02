@@ -1,9 +1,9 @@
-Sequential data access is important. Source, being an important language, includes lists and arrays as a means to store arrays of data.
+Sequential data access is important. Source, being an important language, includes arrays and lists as a means to store arrays of data.
 
-You declare lists with square brackets:
+Let us begin with arrays. An array is a collection of fixed size. You declare arrays with square brackets:
 <pre>
-function initLists() {
-    local a = [] //empty list
+function initArrays() {
+    local a = [] //empty array
     local b = [1] //one item
     local c = [1,2,3] //many items
     local d = [1,"str",2.] //many items, many types
@@ -12,16 +12,45 @@ function initLists() {
 
 You also get and set items in lists with square brackets:
 <pre>
-function indexLists() {
+function indexArrays() {
     local a = [7,8,9]
     print(a[2]) //prints 8
     a[3] = 42
     print(a[3]) //prints 42
 }
 </pre>
-Note that lists are 1-indexed.
+Note that arrays and lists are 1-indexed in Source.
 
-There are [several operations]( core.list) for you to do on lists:
+Getting the size of an array is simple:
+<pre>
+function arraySize() {
+    local a = ["s","f","!"]
+    return a.size() //returns 3
+}
+</pre>
+
+There are [several operations]( core.array) for you to do on arrays:
+<pre>
+function arraysOps() {
+     local a = [5,6,7]
+     a.size() //returns 3
+     a.first() //returns 5
+     a.last() //returns 7
+     a.empty() //returns false
+     
+     a.fill(42) //fills the array with 42s
+     a.copy(2,2) //returns [6,7] as array
+}
+</pre>
+
+Lists are another collection, except with dynamic length. You declare lists using the `as` operator in a special manner:
+<pre>
+function initLists() {
+    local a as list = [1,2,3] as list //The `as list` is important!
+}
+</pre>
+
+Lists have some of the [same operations]( core.list) as arrays. They also have their own functions for adding or removing elements:
 <pre>
 function listOps() {
     local a = [7,8,9]
@@ -32,32 +61,6 @@ function listOps() {
     a.remove(3) //a is now [6,7,8,9]
     a.reverse() //a is now [9,8,7,6]
     a.clear() //a is now []
-}
-</pre>
-
-Getting the size of a list is simple:
-<pre>
-function listSize() {
-    local a = ["s","f","!"]
-    return a.size() //returns 3
-}
-</pre>
-
-There is another type of list in Source: An [array]( core.array). Unlike lists, arrays have a fixed initial size. This means that arrays are faster to access than lists, but have more limited operations.
-<pre>
-function createArray() {
-    local a = [1,2,3,5] as array //the 'as array' there is important!
-}
-
-function arraysOps() {
-     local a = [5,6,7] as array
-     a.size() //returns 3
-     a.first() //returns 5
-     a.last() //returns 7
-     a.empty() //returns false
-     
-     a.fill(42) //fills the array with 42s
-     a.copy(2,2) //returns [6,7] as array
 }
 </pre>
 
@@ -109,4 +112,4 @@ function forEach() {
 }
 </pre>
 
-You can also make your own custom set of iteration variables with a iterator function, but more on that in a later tutorial.
+You can also make your own custom set of iteration variables with a iterator function, but more on that in a [later tutorial](Tutorial, Iterators).
