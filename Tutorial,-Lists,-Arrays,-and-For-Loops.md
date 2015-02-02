@@ -1,4 +1,4 @@
-Sequential data access is important. Source, being an important language, includes lists as a means to store arrays of data.
+Sequential data access is important. Source, being an important language, includes lists and arrays as a means to store arrays of data.
 
 You declare lists with square brackets:
 <pre>
@@ -43,7 +43,25 @@ function listSize() {
 }
 </pre>
 
-For loops can be used to iterate over the contents of a list:
+There is another type of list in Source: An array. Unlike lists, arrays have a fixed initial size. This means that arrays are faster to access than lists, but have more limited operations.
+<pre>
+function createArray() {
+    local a = [1,2,3,5] as array //the 'as array' there is important!
+}
+
+function arraysOps() {
+     local a = [5,6,7] as array
+     a.size() //returns 3
+     a.first() //returns 5
+     a.last() //returns 7
+     a.empty() //returns false
+     
+     a.fill(42) //fills the array with 42s
+     a.copy(2,2) //returns [6,7] as array
+}
+</pre>
+
+For loops can be used to iterate over the contents of a list or an array:
 <pre>
 function forEach() {
     local a = [5,546,4554,12,3]
