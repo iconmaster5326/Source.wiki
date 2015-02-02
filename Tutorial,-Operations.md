@@ -64,8 +64,8 @@ function bitOps() {
 function otherOps() {
     local a as int = 5
     
-    local b as real = a as real //type coercion
-    local c as real = a to real //type casting
+    local b as real = a as real //type casting
+    local c as real = a to real //type conversion
 
     local d as string = "string here"
     d = d ~ " and here" //string concatenation
