@@ -37,7 +37,7 @@ function inlineExample() {
 Which is, in turn, equivalent to:
 <pre>
 function inlineExample() {
-    print(inlinedFunc(2 + 1))
+    print(2 + 1)
 }
 </pre>
 
