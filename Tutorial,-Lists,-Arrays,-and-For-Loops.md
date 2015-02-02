@@ -43,7 +43,7 @@ function listSize() {
 }
 </pre>
 
-There is another type of list in Source: An array. Unlike lists, arrays have a fixed initial size. This means that arrays are faster to access than lists, but have more limited operations.
+There is another type of list in Source: An [array]( core.array). Unlike lists, arrays have a fixed initial size. This means that arrays are faster to access than lists, but have more limited operations.
 <pre>
 function createArray() {
     local a = [1,2,3,5] as array //the 'as array' there is important!
