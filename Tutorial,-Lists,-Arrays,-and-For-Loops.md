@@ -54,13 +54,13 @@ Lists have some of the [same operations]( core.list) as arrays. They also have t
 <pre>
 function listOps() {
     local a = [7,8,9]:
-    a.append(10) //a is now [7,8,9,10]
-    a.prepend(6) //a is now [6,7,8,9,10]
-    a.insert(2,7.5) //a is now [6,7,7.5,8,9,10]
-    a.pop() //a is now [6,7,7.5,8,9]
-    a.remove(3) //a is now [6,7,8,9]
-    a.reverse() //a is now [9,8,7,6]
-    a.clear() //a is now []
+    a.append(10) //a is now [7,8,9,10]:
+    a.prepend(6) //a is now [6,7,8,9,10]:
+    a.insert(2,7.5) //a is now [6,7,7.5,8,9,10]:
+    a.pop() //a is now [6,7,7.5,8,9]:
+    a.remove(3) //a is now [6,7,8,9]:
+    a.reverse() //a is now [9,8,7,6]:
+    a.clear() //a is now []:
 }
 </pre>
 
