@@ -23,6 +23,9 @@ Creates a [list]( core.list) containing I1,I2,I3... and puts it in R0.
 ### MOVA
 Format: **MOVA R0 I1 I2 I3...**  
 Creates an [array]( core.array) containing I1,I2,I3... and puts it in R0.
+### RAWEQ
+Format: **RAWEQ R0 R1 R2**  
+Since `===` has no overload, it appears in SIL. Places in R0 the result of `R1===R2`.
 ### BEGIN
 Format: **BEGIN**  
 Creates a new lexical scope.
