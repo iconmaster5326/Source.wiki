@@ -39,7 +39,7 @@ function arraysOps() {
      a.empty() //returns false
      
      a.fill(42) //fills the array with 42s
-     a.copy(2,2) //returns [6,7] as array
+     a.copy(2,2) //returns [6,7]
 }
 </pre>
 
