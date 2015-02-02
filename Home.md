@@ -12,6 +12,8 @@ Source is a compiled programming language designed to cross-compile. It compiles
 
 [**Getting Started With SourceBox**]( Getting Started With SourceBox)
 
+[**Getting Started With SourceLine**]( Getting Started With SourceLine)
+
 ## Tutorials
 
 1. [**Functions and Variables**]( Tutorial, Functions and Variables)
