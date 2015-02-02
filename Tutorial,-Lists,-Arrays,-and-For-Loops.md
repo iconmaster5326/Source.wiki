@@ -43,17 +43,17 @@ function arraysOps() {
 }
 </pre>
 
-Lists are another collection, except with dynamic length. You declare lists using the `as` operator in a special manner:
+Lists are another collection, except with dynamic length. You declare lists like so:
 <pre>
 function initLists() {
-    local a as list = [1,2,3] as list //The `as list` is important!
+    local a as list = [1,2,3]: //Note the ':' in there!
 }
 </pre>
 
 Lists have some of the [same operations]( core.list) as arrays. They also have their own functions for adding or removing elements:
 <pre>
 function listOps() {
-    local a = [7,8,9] as list
+    local a = [7,8,9]:
     a.append(10) //a is now [7,8,9,10]
     a.prepend(6) //a is now [6,7,8,9,10]
     a.insert(2,7.5) //a is now [6,7,7.5,8,9,10]
