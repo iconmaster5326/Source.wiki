@@ -53,7 +53,7 @@ function initLists() {
 Lists have some of the [same operations]( core.list) as arrays. They also have their own functions for adding or removing elements:
 <pre>
 function listOps() {
-    local a = [7,8,9]
+    local a = [7,8,9] as list
     a.append(10) //a is now [7,8,9,10]
     a.prepend(6) //a is now [6,7,8,9,10]
     a.insert(2,7.5) //a is now [6,7,7.5,8,9,10]
