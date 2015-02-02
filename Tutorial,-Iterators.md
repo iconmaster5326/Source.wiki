@@ -1,4 +1,4 @@
-If you recall the [the tutorial on for loops]( https://github.com/iconmaster5326/Source/wiki/Tutorial%205,%20List%20Operations), you might remember the fact that I mentioned custom iteration variables. Well, this is possible with iterators.
+If you recall the [the tutorial on for loops]( Tutorial, List Operations), you might remember the fact that I mentioned custom iteration variables. Well, this is possible with iterators.
 
 Iterators are similar to functions, except you declare them with the `iterator` keyword:
 <pre>
