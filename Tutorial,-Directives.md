@@ -93,3 +93,34 @@ function func2() {
     local y = 3.14
 }
 </pre>
+
+You can also use directives for conditional compilation. Define a string with [@def]( @def), and use [@ifdef]( @ifdef) or [@ifndef]( @ifndef) to include a function or not:
+<pre>
+@@def=thing
+
+@ifdef=thing
+function willCompile() {
+    
+}
+
+@ifdef=other_thing
+function willNotCompile() {
+    
+}
+</pre>
+You can also use [@undef]( @undef) to undefine definitions:
+<pre>
+@@def=thing
+
+@ifdef=thing
+function willCompile() {
+    
+}
+
+@@undef=thing
+
+@ifndef=thing
+function willCompileToo() {
+    
+}
+</pre>
