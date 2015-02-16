@@ -38,6 +38,8 @@ Source is a compiled programming language designed to cross-compile. It compiles
 
 [**Source for HPPL**]( Using Source for HPPL)
 
+[**Planned Features**]( Planned Features)
+
 ## For Developers
 
 **[Generic Source Platform]( Generic Source Platform)**
