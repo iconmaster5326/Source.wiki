@@ -1,5 +1,5 @@
 * Getter and setter functions
- * ~~put @get on a function to make it get called when the field with the same name is got~~
+ * ~~put @get on a function to make it get called when the field with the same name is got~~ Done for global fields; still need to be done for structs/classes
  * put @set on a function to make it get called when the field with the same name is set
 * Structs
  * Has singular inheritance
