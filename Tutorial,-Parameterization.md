@@ -1,15 +1,15 @@
 Earlier, you learned what the [list]( core.list) type was. In it, you could have elements of mixed data type:
 <pre>
 function validList() {
-    local a as list = [1,"wow",false,[2,5]] //totally valid list
+    local a as list = [1,"wow",false,[2,5]]: //totally valid list
 }
 </pre>
 
 What if you wanted to make sure the elements of a list are all of the same type? Well, there's a way:
 <pre>
 function validList() {
-    local a as list = [1,"wow",false,[2,5]] //valid
-    local b as list[int] = [1,"wow",false,[2,5]] //ERROR: not all types of list are ints!
+    local a as list = [1,"wow",false,[2,5]]: //valid
+    local b as list[int] = [1,"wow",false,[2,5]]: //ERROR: not all types of list are ints!
 }
 </pre>
 This is an example of type parameterization in action. To detonate any type as having parameters, you put square brackets next to the base type and insert any parameter types. In our example, `b` is of type list. This type has one parameter of int.
@@ -18,7 +18,7 @@ With lists, this first parameter indicates the type that the list holds. In real
 Let's see how the list function [append]( core.list.append) reacts to parameters:
 <pre>
 function appendTest() {
-    local li as list[real] = []
+    local li as list[real] = []:
     li.append(2.) //valid
     li.append("HELLO") //ERROR: parameter 1 mismatch: expected real, got string
 }
@@ -44,7 +44,7 @@ Here, we create a function with a parameter that has to be an [int]( core.int) o
 Parameters can get quite complex. Here's a function to flatten a list:
 <pre>
 function list.flatten[T](self as list[list[T]]) as list[T] {
-    local res as list[T] = []
+    local res as list[T] = []:
     for li as list[T] in self {
         res.appendAll(li)
     }
