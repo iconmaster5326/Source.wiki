@@ -86,7 +86,7 @@ function forLoop() {
 Here's one going from 10 to 1:
 <pre>
 function forLoop2() {
-    for i in range(10,1,-1) {
+    for i in revrange(10,1) {
         print(i)
     }
 }
