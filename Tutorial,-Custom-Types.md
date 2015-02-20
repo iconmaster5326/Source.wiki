@@ -2,12 +2,12 @@ In Source, any base data type is extensible. You can create your own types with 
 
 <pre>
 type myType {
-    function doThing(this as myType) {
+    function doThing() {
         print("Thing done!")
     }
 }
 </pre>
-This creates a new type, myType. It can't have fields, but it can have functions. The function `doThing` is now called by `myType.doThing`:
+This creates a new type, myType. It can't have fields, but it can have functions. All functions in a custom type definition are given an argument called `this` implicitly. The function `doThing` is now called by `myType.doThing`:
 <pre>
 function typeTest1(mt as myType) {
     myType.doThing(mt)
@@ -26,11 +26,11 @@ function typeTest2() {
 You can define what happens with the `new` operator with the overload function `_new`:
 <pre>
 type myType2 {
-    function _new(this as myType2) {
+    function _new() {
         print("Created a myType2!")
     }
 
-    function _new(this as myType2, a) {
+    function _new(a) {
         print("Created a myType2 with "~a~"!")
     }
 }
@@ -44,16 +44,16 @@ function typeTest3() {
 You can also extend other types with the `extends`, gaining their functionality:
 <pre>
 type vector2 extends list {
-	function _new(this as vector2,x as int,y as int) {
+	function _new(x as int,y as int) {
 		this.append(x)
 		this.append(y)
 	}
 
-	function getX(this as vector2) {
+	function getX() {
 		return this[1]
 	}
 
-	function getY(this as vector2) {
+	function getY() {
 		return this[2]
 	}
 }
@@ -63,5 +63,20 @@ function v2test() {
 	local v2 = new vector2(5,8)
 	print("X: "~v2.getX())
 	print("Y: "~v2.getY())
+}
+</pre>
+
+If you want to call `this` something else, or you want a function in a custom type that doesn't take said type as an argument, you can use the [@static]( @static) directive:
+
+<pre>
+type staticMethods {
+	@static
+	function doStatic() {
+		print("No need to pass in this!")
+	}
+
+	function doMethod() {
+		print("We passed in "~this)
+	}
 }
 </pre>
