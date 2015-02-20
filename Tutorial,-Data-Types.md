@@ -56,7 +56,7 @@ function typesExample6() {
     local a as bool = true
     local b as char = '!'
     local c as string = "Hello, Source!"
-    local d as list = [1,2,3]
+    local d as array = [1,2,3]
 }
 </pre>
 
