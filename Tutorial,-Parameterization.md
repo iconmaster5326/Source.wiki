@@ -33,7 +33,7 @@ function list.append[T](li as list[T], item as T) {
 </pre>
 The `[T]` after the function name tells us that we are creating a parameterized function. We have one parameter, which we arbitrarily called `T`. In the arguments, we specify that we take a list of `T` and that the item we insert is of type `T`. Since `T` is the same parameter, any calls to `list.append` must be called with arguments that match our definitions: The item to be inserted must be the same as the parameter of the input list.
 
-Right now, the parameter `T` above could represent any type possible. What if we want to be more specific? The possible types for parameters can be narrowed down to a type and it's subtypes as follows:
+Right now, the parameter `T` above could represent any type possible. What if we want to be more specific? The possible types for parameters can be narrowed down to a type and its subtypes as follows:
 <pre>
 function paramTest[A as int](a1 as A,a2 as A) {
     return a1+a2
