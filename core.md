@@ -14,7 +14,7 @@
 * [char]( core.char): The character data type.
 * [array[T]]( core.array): A static-length, length-delineated array type.
 * [list[T]]( core.list): A variable-length array type.
-* [map[V]]( core.map): A variable-length map type.
+* [map[K,V]]( core.map): A variable-length map type.
 
 ### Functions
 
