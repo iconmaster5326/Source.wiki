@@ -6,6 +6,7 @@ _This page contains references to content that is not currently implemented. As 
 
 ### Type Parameters
 
+* `K`: The key type.
 * `V`: The value type.
  
 ### Constructor
